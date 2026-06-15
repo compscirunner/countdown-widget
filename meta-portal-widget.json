@@ -1,0 +1,57 @@
+{
+  "name": "Countdown",
+  "description": "A passive full-screen countdown to a user-entered date, designed for repurposed Meta Portal displays.",
+  "entry": "index.html",
+  "dwellSec": 30,
+  "aspect": "16:9",
+  "author": "compscirunner",
+  "homepage": "https://github.com/compscirunner/countdown-widget",
+  "config": [
+    {
+      "key": "title",
+      "type": "text",
+      "label": "Title",
+      "default": "Retirement"
+    },
+    {
+      "key": "subtitle",
+      "type": "text",
+      "label": "Subtitle",
+      "default": "Days remaining"
+    },
+    {
+      "key": "date",
+      "type": "text",
+      "label": "Countdown date",
+      "required": true,
+      "help": "Date as YYYY-MM-DD, e.g. 2035-06-01."
+    },
+    {
+      "key": "timezone",
+      "type": "text",
+      "label": "Time zone",
+      "help": "IANA name for display formatting, e.g. America/Boise, America/New_York, Europe/London."
+    },
+    {
+      "key": "accent",
+      "type": "text",
+      "label": "Accent color (hex)",
+      "default": "#6ee7b7"
+    },
+    {
+      "key": "done",
+      "type": "text",
+      "label": "Finished text",
+      "default": "Today"
+    }
+  ],
+  "urlParams": {
+    "title": "{title}",
+    "subtitle": "{subtitle}",
+    "date": "{date}",
+    "timezone": "{timezone}",
+    "accent": "{accent}",
+    "done": "{done}"
+  },
+  "permissions": []
+}
